@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipes </title>
+    <link rel="stylesheet" href="website2.css">
+</head>
+<body>
+    <div class="container">
+    <h1 >FOODIE CRUSH</h1>
+    <p >Here you'll find an extensive recipe index running the gamut from breakfast and dinner recipes to everything in between, including some of my all-time favorite recipes, as well as new favorites.</p>
+    <div class="searchbox">
+        <input type="text" placeholder="search for recipes" id="searchinput">
+        <button onclick="searchrecipes()">search</button>
+    </div>
+    </div>
+    <div class="recipes" id="recipes"></div>
+    <div class="notfound" id="notfound">Search your favourite recipes!</div>
+    <div class="popup-card" id="popupcard">
+        <button class="close-btn" onclick="closerecipe()"> Close</button>
+        <h3 id="recipetitle"></h3>
+        <p id="recipedetails"></p>
+    </div>
+    <script src="website2.js"></script>
+</body>
+</html>
